@@ -1,0 +1,20 @@
+# Keil MDK build outputs
+MDK-ARM/*/
+!MDK-ARM/RTE/
+!MDK-ARM/DebugConfig/
+MDK-ARM/*.uvguix.*
+MDK-ARM/JLinkLog.txt
+MDK-ARM/*.lst
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.htm
+*.lnp
+*.dep
+*.build_log.htm
+*.bak
+*.orig
